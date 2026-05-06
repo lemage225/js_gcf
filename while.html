@@ -2,13 +2,37 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>JavaScript</title>
 </head>
 <body>
     <script>
-        var ages =[21, 22, 23, 24, 25, 26, 27, 28];
+        var ages = [21, 22, 23, 25, 26, 27, 28];
         var a = 0;
+        
+        while(a < ages.length) {66
+            
+            document.write(ages[a] + "<hr>");
+            a++;
+        }
+
+          var num = window.prompt("Enter the table to be printed");
+        
+        var i = 1;
+
+        
+        while(i <= 10) {
+            document.write(num + " x " + i + " = " + (num * i) + "<br>");
+            i++;
+        }
+        var table = window.prompt("Enter the table to be printed");
+        var a = 1;
+
+        // Changed ")" to "{"
+        while (a <= 10) { 
+            document.write(table + " x " + a + " = " + (table * a));
+            document.write("<br>");
+            a++;
+        }
     </script>
 </body>
 </html>

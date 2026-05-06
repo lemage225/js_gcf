@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+  // 1. Creation (Fixed: added '=' after student)
+  let student = {
+    name: "Rahul",
+    age: 20
+  };
+
+  // 2. Add
+  student.course = "BCA";
+
+  // 3. Update (Fixed: added '=')
+  student.age = 21; 
+
+  // 4. Access
+  console.log(student.name);
+
+  // 5. Delete
+  delete student.course;
+
+  // 6. Methods
+  console.log(Object.keys(student));   // ["name", "age"]
+  console.log(Object.values(student)); // ["Rahul", 21]
+
+  // 7. Loop (Fixed: added missing closing quote for ": ")
+  for (let key in student) {
+    console.log(key + ": " + student[key]);
+  }
+    </script>
+
+</body>
+</html>

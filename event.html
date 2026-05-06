@@ -1,0 +1,58 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <form action="">
+        <label for="">Username: </label>
+        <input type="text" name="name" id="name" placeholder="Enter Your Name" onfocus="focusField(this)"
+            onblur="blurField(this)" onkeyup="showLength(this)">
+        <span id="msg"></span>
+        <br>
+    </form>
+
+
+    <script>
+
+        function cout(value) {
+            document.write(value);
+        }
+
+        function hoverTitle(element) {
+            element.style.color = "blue"
+            element.style.fontWeight = "bold"
+        }
+
+        function omo(element) {
+            element.style.color = "blue"
+            element.style.fontWeight = "bold"
+        }
+
+        function omt(element) {
+            element.style.color = ""
+            element.style.fontWeight = ""
+        }
+
+        function focusField(element) {
+            element.style.backgroundColor = "aliceblue"
+        }
+
+        function blurField(element) {
+            element.style.backgroundColor = "white"
+        }
+
+        function showLength(element) {
+            document.getElementById("msg").innerText = "Length: " + element.value.length
+        }
+
+
+
+        function pageLoad() {
+            alert("Welcome to the Event Handling Demo! Page loaded successfully!")
+        }
+    </script>
+ </body>
+ </html>
